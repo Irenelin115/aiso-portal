@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+  --color-aiso-blue: #2356D8;
+  --color-aiso-navy: #0D1B4B;
+  --color-aiso-dark: #080F2A;
+  --color-aiso-light: #F0F2FA;
+  --color-aiso-text-blue: #2563EB;
+}
+
+body {
+  font-family: system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;
+  background: #ffffff;
+  color: #111;
+}
+
+.hero-bg {
+  background:
+    radial-gradient(ellipse at 30% 110%, rgba(35, 86, 216, 0.7) 0%, transparent 55%),
+    radial-gradient(ellipse at 80% 5%, rgba(80, 40, 180, 0.35) 0%, transparent 45%),
+    radial-gradient(ellipse at 50% 80%, rgba(100, 80, 220, 0.25) 0%, transparent 60%),
+    #080F2A;
+}
+
+.about-bg {
+  background: linear-gradient(180deg, #d8d8f0 0%, #e8eaf8 20%, #f4f5fc 50%, #ffffff 100%);
+}
+
+.partners-bg {
+  background: linear-gradient(180deg, #f0f1fb 0%, #eaecf8 100%);
+}
