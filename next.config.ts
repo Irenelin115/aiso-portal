@@ -9,6 +9,9 @@ const nextConfig: NextConfig = {
   trailingSlash: isGithubActions ? true : false,
   images: {
     unoptimized: isGithubActions,
+    dangerouslyAllowSVG: true,
+    contentDispositionType: "attachment",
+    contentSecurityPolicy: "default-src 'self'; script-src 'none'; sandbox;",
   },
 };
 

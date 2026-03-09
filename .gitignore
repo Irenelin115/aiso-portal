@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# source material folders (not for deployment)
+企業軟體規格/
+主機規格/
+*.xlsx
+~$*
