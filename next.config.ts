@@ -7,11 +7,13 @@ const nextConfig: NextConfig = {
   output: isGithubActions ? "export" : undefined,
   basePath: isGithubActions ? "/aiso-portal" : "",
   trailingSlash: isGithubActions ? true : false,
+  env: {
+    NEXT_PUBLIC_BASE_PATH: isGithubActions ? "/aiso-portal" : "",
+  },
   images: {
-    unoptimized: isGithubActions,
+    loader: "custom",
+    loaderFile: "./src/lib/imageLoader.ts",
     dangerouslyAllowSVG: true,
-    contentDispositionType: "attachment",
-    contentSecurityPolicy: "default-src 'self'; script-src 'none'; sandbox;",
   },
 };
 
