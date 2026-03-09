@@ -206,6 +206,7 @@ export default function HardwareForm({ initial, softwareOptions, onSave, onCance
       bestFor,
       extraCount: Math.max(0, bestFor.length - 3),
       matchTags: mergedTags,
+      optionalSoftwareIds: selectedSw,
     });
   }
 
